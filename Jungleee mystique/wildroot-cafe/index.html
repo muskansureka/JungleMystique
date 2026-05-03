@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Wildroot Café — Brewed in the Wild</title>
+<meta name="description" content="A jungle safari café serving slow-brewed coffee, tropical sips and bold flavors in an indoor rainforest." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="brand">
+      <span class="brand-mark">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96a1 1 0 0 1 1.8.66c0 1.78-.07 3.34-.4 4.69-1.49 6.07-7.96 7.7-9.6 11.69Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+      </span>
+      <span class="brand-text">WILDROOT</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#story">Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a href="#visit" class="btn-reserve">Reserve</a>
+  </div>
+</nav>
+<section class="hero" id="hero">
+  <div class="hero-bg parallax" data-speed="0.4">
+    <img src="assets/jungle-bg.jpg" alt="" />
+    <div class="hero-bg-sun"></div>
+    <div class="hero-bg-fade"></div>
+  </div>
+  <div class="hero-leaf-tl parallax" data-speed="0.25" aria-hidden="true">
+    <div class="hero-leaf-tl-bush">
+      <span class="leaf-cluster leaf-a"></span>
+      <span class="leaf-cluster leaf-b"></span>
+      <span class="leaf-cluster leaf-c"></span>
+      <span class="leaf-cluster leaf-d"></span>
+      <span class="leaf-cluster leaf-e"></span>
+    </div>
+  </div>
+  <div class="hero-leaf-br parallax" data-speed="-0.15" aria-hidden="true">
+    <div class="hero-leaf-br-motion">
+      <svg class="hero-leaf-br-art" viewBox="0 0 320 560" xmlns="http://www.w3.org/2000/svg" fill="none">
+        <defs>
+          <linearGradient id="leafFill" x1="36" y1="508" x2="278" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#0b4d2b"/>
+            <stop offset="0.24" stop-color="#2d8d3e"/>
+            <stop offset="0.5" stop-color="#9fd85a"/>
+            <stop offset="0.76" stop-color="#5aa53f"/>
+            <stop offset="1" stop-color="#174f30"/>
+          </linearGradient>
+          <linearGradient id="leafShadow" x1="72" y1="482" x2="250" y2="104" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#072717" stop-opacity="0.05"/>
+            <stop offset="1" stop-color="#efffc3" stop-opacity="0.45"/>
+          </linearGradient>
+          <linearGradient id="leafStem" x1="54" y1="486" x2="260" y2="58" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f4ea7b"/>
+            <stop offset="0.45" stop-color="#d9ea53"/>
+            <stop offset="1" stop-color="#f8f0a6"/>
+          </linearGradient>
+        </defs>
+        <path d="M42 506C22 431 23 342 52 242C82 141 152 55 286 18C304 121 299 223 269 320C234 431 158 494 42 506Z" fill="url(#leafFill)"/>
+        <path d="M64 482C63 412 87 329 129 247C171 165 217 92 283 31C287 108 273 186 244 270C214 356 157 428 64 482Z" fill="url(#leafShadow)" opacity="0.44"/>
+        <path d="M58 482C118 407 180 274 259 52" stroke="url(#leafStem)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M88 430C119 406 149 376 182 329" stroke="#d5f38a" stroke-opacity="0.54" stroke-width="3" stroke-linecap="round"/>
+        <path d="M103 379C142 349 175 312 213 252" stroke="#d5f38a" stroke-opacity="0.42" stroke-width="3" stroke-linecap="round"/>
+        <path d="M121 320C160 287 193 246 228 190" stroke="#d5f38a" stroke-opacity="0.34" stroke-width="3" stroke-linecap="round"/>
+        <path d="M150 258C183 225 210 193 242 141" stroke="#d5f38a" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+        <path d="M90 433C108 401 123 369 138 311" stroke="#1d6b35" stroke-opacity="0.3" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M107 382C126 349 145 311 162 255" stroke="#1d6b35" stroke-opacity="0.24" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M130 321C150 285 171 247 191 197" stroke="#1d6b35" stroke-opacity="0.22" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M160 259C181 224 204 190 226 149" stroke="#1d6b35" stroke-opacity="0.18" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M43 506C22 431 23 342 52 242C82 141 152 55 286 18" stroke="#baf472" stroke-opacity="0.32" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="drift-leaves" aria-hidden="true">
+    <span class="drift-leaf drift-leaf-a" style="left:15%; animation-delay:0s; animation-duration:12s"></span>
+    <span class="drift-leaf drift-leaf-b" style="left:37%; animation-delay:3.2s; animation-duration:14s"></span>
+    <span class="drift-leaf drift-leaf-c" style="left:59%; animation-delay:6.4s; animation-duration:16s"></span>
+    <span class="drift-leaf drift-leaf-d" style="left:81%; animation-delay:9.6s; animation-duration:18s"></span>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-text" data-fade>
+      <span class="pill">
+        <span class="pill-dot"></span> Now brewing in the wild
+      </span>
+      <h1 class="hero-title">
+        <span class="reveal">Brewed</span>
+        <span class="reveal italic glow">in the</span>
+        <span class="reveal">Wild.</span>
+      </h1>
+      <p class="hero-sub">A jungle-inspired café where every cup carries the rhythm of the rainforest. Slow coffee, loud flavors.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn-primary glow-anim">Explore Menu</a>
+        <a href="#story" class="btn-ghost">Our Story</a>
+      </div>
+    </div>
+
+    <div class="hero-coffee-wrap">
+      <div class="hero-coffee">
+        <div class="steam">
+          <span style="animation-delay:0s"></span>
+          <span style="animation-delay:0.7s"></span>
+          <span style="animation-delay:1.4s"></span>
+        </div>
+        <div class="coffee-glow"></div>
+        <img src="assets/hero-coffee.jpg" alt="Tiger latte art in a rustic mug" />
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<section class="marquee">
+  <div class="marquee-track">
+    <span>✦ Slow brew</span><span>✦ Wild flavors</span><span>✦ Indoor rainforest</span><span>✦ Fire-roasted</span><span>✦ Vinyl Sundays</span>
+    <span>✦ Slow brew</span><span>✦ Wild flavors</span><span>✦ Indoor rainforest</span><span>✦ Fire-roasted</span><span>✦ Vinyl Sundays</span>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="container story-grid">
+    <div class="story-image" data-reveal>
+      <img src="assets/cafe-interior.jpg" alt="Café interior with hanging plants" />
+    </div>
+    <div class="story-text" data-reveal>
+      <span class="eyebrow amber">✦ Our Story</span>
+      <h2 class="section-title dark">Born from a <span class="italic terra">wild</span> idea.</h2>
+      <p>Wildroot was founded by two travelers who fell in love with the slow rituals of the rainforest. We bring that calm — and that bold, untamed flavor — to every cup we serve.</p>
+      <p>From single-origin beans roasted over open flame to tropical sips inspired by canopy fruits, every detail is a love letter to the wild.</p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="menu-sun"></div>
+  <div class="container">
+    <div class="menu-head">
+      <div>
+        <span class="eyebrow glow">✦ The Menu</span>
+        <h2 class="section-title light">Sips from the <span class="italic glow">canopy.</span></h2>
+      </div>
+      <p class="menu-intro">Hand-crafted drinks inspired by the wild. Every sip is an expedition into flavor.</p>
+    </div>
+
+    <div class="drinks">
+      <article class="drink" data-reveal>
+        <div class="drink-img">
+          <img src="assets/drink-espresso.jpg" alt="Tiger Latte"/>
+          <span class="tag">Bold</span>
+        </div>
+        <div class="drink-body">
+          <div class="drink-row"><h3>Tiger Latte</h3><span class="price">$6</span></div>
+          <p>Double espresso, salted caramel, cardamom foam.</p>
+        </div>
+      </article>
+      <article class="drink" data-reveal>
+        <div class="drink-img">
+          <img src="assets/drink-matcha.jpg" alt="Jungle Matcha"/>
+          <span class="tag">Signature</span>
+        </div>
+        <div class="drink-body">
+          <div class="drink-row"><h3>Jungle Matcha</h3><span class="price">$7</span></div>
+          <p>Ceremonial matcha, oat milk, basil syrup.</p>
+        </div>
+      </article>
+      <article class="drink" data-reveal>
+        <div class="drink-img">
+          <img src="assets/drink-mango.jpg" alt="Safari Sunrise"/>
+          <span class="tag">Tropical</span>
+        </div>
+        <div class="drink-body">
+          <div class="drink-row"><h3>Safari Sunrise</h3><span class="price">$8</span></div>
+          <p>Mango, passionfruit, ginger, lime spritz.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="experience" id="experience">
+  <img src="assets/leaf-2.png" alt="" class="exp-leaf"/>
+  <div class="container">
+    <div class="exp-head">
+      <span class="eyebrow amber">✦ The Experience</span>
+      <h2 class="section-title dark">More than a <span class="italic terra">café.</span></h2>
+    </div>
+    <div class="features">
+      <div class="feature" data-reveal>
+        <div class="feature-icon">☕</div>
+        <h3>Slow Brew Bar</h3>
+        <p>Watch our baristas craft single-origin pour-overs.</p>
+      </div>
+      <div class="feature" data-reveal>
+        <div class="feature-icon">🌴</div>
+        <h3>Indoor Jungle</h3>
+        <p>200+ plants. A living, breathing dining room.</p>
+      </div>
+      <div class="feature" data-reveal>
+        <div class="feature-icon">🎶</div>
+        <h3>Vinyl Sundays</h3>
+        <p>Tropical funk and afrobeat all afternoon long.</p>
+      </div>
+      <div class="feature" data-reveal>
+        <div class="feature-icon">🔥</div>
+        <h3>Fire-Roasted</h3>
+        <p>Beans roasted in-house over open flames daily.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="visit" id="visit">
+  <div class="visit-bg"><img src="assets/jungle-bg.jpg" alt=""/></div>
+  <div class="visit-fade"></div>
+  <div class="container visit-inner">
+    <h2 class="visit-title" data-reveal>Come find <br/><span class="italic glow">the wild.</span></h2>
+    <a href="#" class="btn-primary glow-anim big" data-reveal>Reserve a Table</a>
+    <div class="contact-grid">
+      <div class="contact" data-reveal>
+        <span class="contact-icon">📍</span>
+        <div><div class="contact-label">Find us</div><div class="contact-value">42 Banyan Lane, Jungle District</div></div>
+      </div>
+      <div class="contact" data-reveal>
+        <span class="contact-icon">⏰</span>
+        <div><div class="contact-label">Open daily</div><div class="contact-value">7am — 10pm</div></div>
+      </div>
+      <div class="contact" data-reveal>
+        <span class="contact-icon">📞</span>
+        <div><div class="contact-label">Reach out</div><div class="contact-value">+1 (555) 042-WILD</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="brand"><span class="brand-text">WILDROOT</span></div>
+    <p>© 2026 Wildroot Café. Brewed in the wild.</p>
+  </div> 
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
